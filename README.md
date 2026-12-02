@@ -1,8 +1,8 @@
-# Expired One-Word Domains (14,941)
+# Expired One-Word Domains (16,745)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_expired_oneword_domains&utm_content=top_home).
 
-1,000 one-word domain names whose registration has expired, refreshed every night. Each word exists once on each ending, so an expired name is that word coming back, once. 14,941 names are in [the list](https://unique.domains/domains/expired) today.
+1,000 one-word domain names whose registration has expired, refreshed every night. Each word exists once on each ending, so an expired name is that word coming back, once. 16,745 names are in [the list](https://unique.domains/domains/expired) today.
 
 You are not the only one reading it: drop catchers and investors follow expiry lists every day. A name may have been renewed or registered again, so [check a name](https://unique.domains/availability) before you act on it.
 
@@ -33,6 +33,7 @@ The first 20 rows of the file, in the file's order.
 | badge.zone      | expired | —              | —             | high           | low    | 5      |
 | abracadabra.one | expired | —              | —             | high           | high   | 11     |
 | couple.one      | expired | —              | —             | high           | low    | 6      |
+| novator.store   | expired | —              | —             | high           | medium | 7      |
 | analyzing.info  | expired | —              | —             | high           | low    | 9      |
 | solidus.money   | expired | —              | —             | high           | medium | 7      |
 | sobremesa.us    | expired | —              | —             | high           | medium | 9      |
@@ -40,6 +41,7 @@ The first 20 rows of the file, in the file's order.
 | lcsw.it         | expired | —              | —             | high           | low    | 4      |
 | address.im      | expired | —              | —             | high           | low    | 7      |
 | aurelia.network | expired | —              | —             | high           | medium | 7      |
+| enabled.vision  | expired | —              | —             | high           | low    | 7      |
 | credit.city     | expired | —              | —             | high           | medium | 6      |
 | web.one         | expired | —              | —             | high           | high   | 3      |
 | mindbender.tv   | expired | —              | —             | high           | low    | 10     |
@@ -48,8 +50,6 @@ The first 20 rows of the file, in the file's order.
 | finale.beer     | expired | —              | —             | high           | low    | 6      |
 | closeout.info   | expired | —              | —             | high           | low    | 9      |
 | awaits.site     | expired | —              | —             | high           | low    | 6      |
-| flippy.live     | expired | —              | —             | high           | medium | 6      |
-| dear.center     | expired | —              | —             | high           | low    | 4      |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 14,941 names in the live list today.
+- The files hold 1,000 rows of the 16,745 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
