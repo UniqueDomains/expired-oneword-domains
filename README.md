@@ -1,8 +1,8 @@
-# Expired One-Word Domains (18,943)
+# Expired One-Word Domains (19,453)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_expired_oneword_domains&utm_content=top_home).
 
-1,000 one-word domain names whose registration has expired, refreshed every night. Each word exists once on each ending, so an expired name is that word coming back, once. 18,943 names are in [the list](https://unique.domains/domains/expired) today.
+1,000 one-word domain names whose registration has expired, refreshed every night. Each word exists once on each ending, so an expired name is that word coming back, once. 19,453 names are in [the list](https://unique.domains/domains/expired) today.
 
 You are not the only one reading it: drop catchers and investors follow expiry lists every day. A name may have been renewed or registered again, so [check a name](https://unique.domains/availability) before you act on it.
 
@@ -22,34 +22,34 @@ df = pd.read_csv("https://raw.githubusercontent.com/UniqueDomains/expired-onewor
 print(df.head())
 ```
 
-Also on [Kaggle](https://www.kaggle.com/datasets/uniquedomains/expired-one-word-domains).
+Also on <a href="https://www.kaggle.com/datasets/uniquedomains/expired-one-word-domains"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white"></a> <a href="https://huggingface.co/datasets/UniqueDomains/expired-oneword-domains"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black"></a>
 
 ## Sample rows
 
-The first 20 rows of the file, in the file's order.
+The first 20 names of the file in alphabetical order.
 
-| domain           | status  | purchase_price | renewal_price | attractiveness | demand | length |
-| ---------------- | ------- | -------------- | ------------- | -------------- | ------ | ------ |
-| badge.zone       | expired | —              | —             | high           | low    | 5      |
-| abracadabra.one  | expired | —              | —             | high           | high   | 11     |
-| couple.one       | expired | —              | —             | high           | low    | 6      |
-| novator.store    | expired | —              | —             | high           | medium | 7      |
-| analyzing.info   | expired | —              | —             | high           | low    | 9      |
-| solidus.money    | expired | —              | —             | high           | medium | 7      |
-| sobremesa.us     | expired | —              | —             | high           | medium | 9      |
-| hyphen.digital   | expired | —              | —             | high           | medium | 6      |
-| lcsw.it          | expired | —              | —             | high           | low    | 4      |
-| address.im       | expired | —              | —             | high           | low    | 7      |
-| unmatched.fit    | expired | —              | —             | high           | low    | 9      |
-| aurelia.network  | expired | —              | —             | high           | medium | 7      |
-| enabled.vision   | expired | —              | —             | high           | low    | 7      |
-| credit.city      | expired | —              | —             | high           | medium | 6      |
-| web.one          | expired | —              | —             | high           | high   | 3      |
-| mindbender.tv    | expired | —              | —             | high           | low    | 10     |
-| forecaster.store | expired | —              | —             | high           | low    | 10     |
-| cyber.earth      | expired | —              | —             | high           | high   | 5      |
-| ads.cx           | expired | —              | —             | high           | low    | 3      |
-| finale.beer      | expired | —              | —             | high           | low    | 6      |
+| domain                | status  | purchase_price | renewal_price | demand | length |
+| --------------------- | ------- | -------------- | ------------- | ------ | ------ |
+| aaaa.health           | expired | —              | —             | low    | 4      |
+| aadc.store            | expired | —              | —             | low    | 4      |
+| abracadabra.one       | expired | —              | —             | high   | 11     |
+| abysmal.so            | expired | $68.98         | —             | low    | 7      |
+| acceding.site         | expired | —              | —             | low    | 8      |
+| accommodation.company | expired | —              | —             | medium | 13     |
+| accommodation.rentals | expired | —              | —             | medium | 13     |
+| acid.moe              | expired | —              | —             | low    | 4      |
+| acle.site             | expired | —              | —             | low    | 4      |
+| adaptable.health      | expired | —              | —             | low    | 9      |
+| address.im            | expired | —              | —             | low    | 7      |
+| adept.fun             | expired | —              | —             | medium | 5      |
+| ads.cx                | expired | —              | —             | low    | 3      |
+| advertised.it         | expired | —              | —             | low    | 10     |
+| aeon.design           | expired | —              | —             | medium | 4      |
+| aerobics.nyc          | expired | —              | —             | low    | 8      |
+| afterburner.pro       | expired | —              | —             | low    | 11     |
+| aids.help             | expired | —              | —             | low    | 4      |
+| ailing.casa           | expired | —              | —             | low    | 6      |
+| albuca.site           | expired | —              | —             | low    | 6      |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 18,943 names in the live list today.
+- The files hold 1,000 rows of the 19,453 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
