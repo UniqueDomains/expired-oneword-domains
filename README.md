@@ -33,6 +33,7 @@ The first 20 names of the file in alphabetical order.
 | aaaa.health           | expired | —              | —             | low    | 4      |
 | aadc.store            | expired | —              | —             | low    | 4      |
 | abracadabra.one       | expired | —              | —             | high   | 11     |
+| absorpt.space         | expired | —              | —             | low    | 7      |
 | abysmal.so            | expired | $68.98         | —             | low    | 7      |
 | acceding.site         | expired | —              | —             | low    | 8      |
 | accommodation.company | expired | —              | —             | medium | 13     |
@@ -49,7 +50,6 @@ The first 20 names of the file in alphabetical order.
 | afterburner.pro       | expired | —              | —             | low    | 11     |
 | aids.help             | expired | —              | —             | low    | 4      |
 | ailing.casa           | expired | —              | —             | low    | 6      |
-| albuca.site           | expired | —              | —             | low    | 6      |
 
 ## What is in the data
 
