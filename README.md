@@ -47,9 +47,9 @@ The first 20 names of the file in alphabetical order.
 | advertised.it         | expired | —              | —             | low    | 10     |
 | aeon.design           | expired | —              | —             | medium | 4      |
 | aerobics.nyc          | expired | —              | —             | low    | 8      |
+| aflush.site           | expired | —              | —             | low    | 6      |
 | afterburner.pro       | expired | —              | —             | low    | 11     |
 | aids.help             | expired | —              | —             | low    | 4      |
-| ailing.casa           | expired | —              | —             | low    | 6      |
 
 ## What is in the data
 
