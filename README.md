@@ -32,6 +32,8 @@ The first 20 names of the file in alphabetical order.
 | --------------------- | ------- | -------------- | ------------- | ------ | ------ |
 | aaaa.health           | expired | —              | —             | low    | 4      |
 | aadc.store            | expired | —              | —             | low    | 4      |
+| abbey.info            | expired | —              | —             | low    | 5      |
+| abcs.me               | expired | —              | —             | medium | 4      |
 | abracadabra.one       | expired | —              | —             | high   | 11     |
 | absorpt.space         | expired | —              | —             | low    | 7      |
 | abysmal.so            | expired | $68.98         | —             | low    | 7      |
@@ -41,7 +43,6 @@ The first 20 names of the file in alphabetical order.
 | acid.moe              | expired | —              | —             | low    | 4      |
 | acle.site             | expired | —              | —             | low    | 4      |
 | adaptable.health      | expired | —              | —             | low    | 9      |
-| address.im            | expired | —              | —             | low    | 7      |
 | adept.fun             | expired | —              | —             | medium | 5      |
 | ads.cx                | expired | —              | —             | low    | 3      |
 | advertised.it         | expired | —              | —             | low    | 10     |
@@ -49,7 +50,6 @@ The first 20 names of the file in alphabetical order.
 | aerobics.nyc          | expired | —              | —             | low    | 8      |
 | aflush.site           | expired | —              | —             | low    | 6      |
 | afterburner.pro       | expired | —              | —             | low    | 11     |
-| aids.help             | expired | —              | —             | low    | 4      |
 
 ## What is in the data
 
