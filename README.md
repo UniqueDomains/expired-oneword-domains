@@ -31,25 +31,25 @@ The first 20 names of the file in alphabetical order.
 | domain                | status  | purchase_price | renewal_price | demand | length |
 | --------------------- | ------- | -------------- | ------------- | ------ | ------ |
 | aaaa.health           | expired | —              | —             | low    | 4      |
-| aadc.store            | expired | —              | —             | low    | 4      |
 | abbey.info            | expired | —              | —             | low    | 5      |
 | abcs.me               | expired | —              | —             | medium | 4      |
 | abracadabra.one       | expired | —              | —             | high   | 11     |
+| absinth.site          | expired | —              | —             | low    | 7      |
 | absorpt.space         | expired | —              | —             | low    | 7      |
 | abysmal.so            | expired | $68.98         | —             | low    | 7      |
+| abyss.studio          | expired | —              | —             | medium | 5      |
+| academy.cafe          | expired | —              | —             | medium | 7      |
 | acceding.site         | expired | —              | —             | low    | 8      |
 | accommodation.company | expired | —              | —             | medium | 13     |
 | accommodation.rentals | expired | —              | —             | medium | 13     |
 | acid.moe              | expired | —              | —             | low    | 4      |
 | acle.site             | expired | —              | —             | low    | 4      |
 | adaptable.health      | expired | —              | —             | low    | 9      |
+| adenosis.space        | expired | —              | —             | low    | 8      |
 | adept.fun             | expired | —              | —             | medium | 5      |
 | ads.cx                | expired | —              | —             | low    | 3      |
-| advertised.it         | expired | —              | —             | low    | 10     |
 | aeon.design           | expired | —              | —             | medium | 4      |
 | aerobics.nyc          | expired | —              | —             | low    | 8      |
-| aflush.site           | expired | —              | —             | low    | 6      |
-| afterburner.pro       | expired | —              | —             | low    | 11     |
 
 ## What is in the data
 
