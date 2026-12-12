@@ -1,6 +1,6 @@
 # Changelog
 
-## 2026-12-11
+## 2026-12-12
 
 - Rebuilt the public extract: 1,000 rows.
 - The live list holds 24,161 names today.

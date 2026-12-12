@@ -42,7 +42,6 @@ The first 20 names of the file in alphabetical order.
 | accommodation.company | expired | —              | —             | medium | 13     |
 | accommodation.rentals | expired | —              | —             | medium | 13     |
 | acid.moe              | expired | —              | —             | low    | 4      |
-| acle.site             | expired | —              | —             | low    | 4      |
 | adaptable.health      | expired | —              | —             | low    | 9      |
 | adenosis.space        | expired | —              | —             | low    | 8      |
 | adept.fun             | expired | —              | —             | medium | 5      |
@@ -50,6 +49,7 @@ The first 20 names of the file in alphabetical order.
 | aeon.design           | expired | —              | —             | high   | 4      |
 | aerobics.nyc          | expired | —              | —             | low    | 8      |
 | afrl.xyz              | expired | —              | —             | low    | 4      |
+| aids.help             | expired | —              | —             | low    | 4      |
 
 ## What is in the data
 
