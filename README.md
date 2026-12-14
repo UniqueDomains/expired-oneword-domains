@@ -39,17 +39,17 @@ The first 20 names of the file in alphabetical order.
 | abysmal.so            | expired | $68.98         | —             | low    | 7      |
 | abyss.studio          | expired | —              | —             | medium | 5      |
 | acceding.site         | expired | —              | —             | low    | 8      |
-| accommodation.company | expired | —              | —             | medium | 13     |
 | accommodation.rentals | expired | —              | —             | medium | 13     |
 | acid.moe              | expired | —              | —             | low    | 4      |
 | acontia.site          | expired | —              | —             | low    | 7      |
 | adaptable.health      | expired | —              | —             | low    | 9      |
 | adenosis.space        | expired | —              | —             | low    | 8      |
 | adept.fun             | expired | —              | —             | medium | 5      |
-| ads.cx                | expired | —              | —             | low    | 3      |
 | aeon.design           | expired | —              | —             | high   | 4      |
 | aerobics.nyc          | expired | —              | —             | low    | 8      |
 | afrl.xyz              | expired | —              | —             | low    | 4      |
+| aids.help             | expired | —              | —             | low    | 4      |
+| airspeed.uk           | expired | —              | —             | low    | 8      |
 
 ## What is in the data
 
