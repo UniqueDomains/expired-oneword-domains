@@ -34,6 +34,7 @@ The first 20 names of the file in alphabetical order.
 | abbey.info            | expired | —              | —             | low    | 5      |
 | abcs.me               | expired | —              | —             | medium | 4      |
 | abracadabra.one       | expired | —              | —             | high   | 11     |
+| absent.city           | expired | —              | —             | low    | 6      |
 | absinth.site          | expired | —              | —             | low    | 7      |
 | abysmal.so            | expired | $68.98         | —             | low    | 7      |
 | abyss.studio          | expired | —              | —             | medium | 5      |
@@ -49,7 +50,6 @@ The first 20 names of the file in alphabetical order.
 | aerobics.nyc          | expired | —              | —             | low    | 8      |
 | afrl.xyz              | expired | —              | —             | low    | 4      |
 | afsm.space            | expired | —              | —             | low    | 4      |
-| aids.help             | expired | —              | —             | low    | 4      |
 
 ## What is in the data
 
