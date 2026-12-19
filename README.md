@@ -1,8 +1,8 @@
-# Expired One-Word Domains (26,666)
+# Expired One-Word Domains (27,278)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_expired_oneword_domains&utm_content=top_home).
 
-1,000 one-word domain names whose registration has expired, refreshed every night. Each word exists once on each ending, so an expired name is that word coming back, once. 26,666 names are in [the list](https://unique.domains/domains/expired) today.
+1,000 one-word domain names whose registration has expired, refreshed every night. Each word exists once on each ending, so an expired name is that word coming back, once. 27,278 names are in [the list](https://unique.domains/domains/expired) today.
 
 You are not the only one reading it: drop catchers and investors follow expiry lists every day. A name may have been renewed or registered again, so [check a name](https://unique.domains/availability) before you act on it.
 
@@ -36,6 +36,7 @@ The first 20 names of the file in alphabetical order.
 | abracadabra.one       | expired | —              | —             | high   | 11     |
 | absent.city           | expired | —              | —             | low    | 6      |
 | absinth.site          | expired | —              | —             | low    | 7      |
+| absorbency.work       | expired | —              | —             | low    | 10     |
 | abysmal.so            | expired | $68.98         | —             | low    | 7      |
 | abyss.studio          | expired | —              | —             | medium | 5      |
 | acceding.site         | expired | —              | —             | low    | 8      |
@@ -49,7 +50,6 @@ The first 20 names of the file in alphabetical order.
 | aeon.design           | expired | —              | —             | high   | 4      |
 | aerobate.site         | expired | —              | —             | low    | 8      |
 | aerobics.nyc          | expired | —              | —             | low    | 8      |
-| afrl.xyz              | expired | —              | —             | low    | 4      |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 26,666 names in the live list.
+- The files hold 1,000 rows of the 27,278 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
