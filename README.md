@@ -33,6 +33,7 @@ The first 20 names of the file in alphabetical order.
 | aaaa.health           | expired | —              | —             | low    | 4      |
 | abbey.info            | expired | —              | —             | low    | 5      |
 | abcs.me               | expired | —              | —             | medium | 4      |
+| abox.pro              | expired | —              | —             | low    | 4      |
 | abracadabra.one       | expired | —              | —             | high   | 11     |
 | absent.city           | expired | —              | —             | low    | 6      |
 | absinth.site          | expired | —              | —             | low    | 7      |
@@ -43,13 +44,12 @@ The first 20 names of the file in alphabetical order.
 | accommodation.rentals | expired | —              | —             | low    | 13     |
 | acid.moe              | expired | —              | —             | low    | 4      |
 | acontia.site          | expired | —              | —             | low    | 7      |
+| acrose.site           | expired | —              | —             | low    | 6      |
 | adaptable.health      | expired | —              | —             | low    | 9      |
 | adatom.space          | expired | —              | —             | low    | 6      |
 | adenosis.space        | expired | —              | —             | low    | 8      |
 | adept.fun             | expired | —              | —             | medium | 5      |
 | aeon.design           | expired | —              | —             | high   | 4      |
-| aerobate.site         | expired | —              | —             | low    | 8      |
-| aerobics.nyc          | expired | —              | —             | low    | 8      |
 
 ## What is in the data
 
