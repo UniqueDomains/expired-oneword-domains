@@ -1,8 +1,8 @@
 # Changelog
 
-## 2026-12-21
+## 2026-12-22
 
 - Rebuilt the public extract: 1,000 rows.
-- The live list holds 28,304 names.
+- The live list holds 28,824 names.
 
 For a stable reference, cite a dated release: each one is archived on Zenodo with its own DOI.

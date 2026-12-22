@@ -1,8 +1,8 @@
-# Expired One-Word Domains (28,304)
+# Expired One-Word Domains (28,824)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_expired_oneword_domains&utm_content=top_home).
 
-1,000 one-word domain names whose registration has expired, refreshed every night. Each word exists once on each ending, so an expired name is that word coming back, once. 28,304 names are in [the list](https://unique.domains/domains/expired) today.
+1,000 one-word domain names whose registration has expired, refreshed every night. Each word exists once on each ending, so an expired name is that word coming back, once. 28,824 names are in [the list](https://unique.domains/domains/expired) today.
 
 You are not the only one reading it: drop catchers and investors follow expiry lists every day. A name may have been renewed or registered again, so [check a name](https://unique.domains/availability) before you act on it.
 
@@ -49,7 +49,7 @@ The first 20 names of the file in alphabetical order.
 | adatom.space          | expired | —              | —             | low    | 6      |
 | adenosis.space        | expired | —              | —             | low    | 8      |
 | adept.fun             | expired | —              | —             | medium | 5      |
-| aeon.design           | expired | —              | —             | high   | 4      |
+| admit.tech            | expired | —              | —             | low    | 5      |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 28,304 names in the live list.
+- The files hold 1,000 rows of the 28,824 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
