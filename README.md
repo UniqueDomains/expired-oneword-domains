@@ -45,11 +45,11 @@ The first 20 names of the file in alphabetical order.
 | acid.moe              | expired | —              | —             | low    | 4      |
 | acontia.site          | expired | —              | —             | low    | 7      |
 | acrose.site           | expired | —              | —             | low    | 6      |
+| actually.news         | expired | —              | —             | medium | 8      |
 | adaptable.health      | expired | —              | —             | low    | 9      |
 | adatom.space          | expired | —              | —             | low    | 6      |
 | adenosis.space        | expired | —              | —             | low    | 8      |
 | adept.fun             | expired | —              | —             | medium | 5      |
-| admit.tech            | expired | —              | —             | low    | 5      |
 
 ## What is in the data
 
